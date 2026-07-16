@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Ryo's personal page">
+  <title>Ryo.</title>
+  <style>
+    :root{--ink:#f3f5ed;--muted:#8b9087;--lime:#c8ff32;--panel:rgba(21,23,20,.72)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#090a08;color:var(--ink);font-family:Arial,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
+    main{position:relative;min-height:100svh;overflow:hidden;padding:0 7vw;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:48px 48px}
+    .ambient{position:absolute;width:36rem;height:36rem;border-radius:50%;filter:blur(100px);opacity:.12;pointer-events:none}.one{background:var(--lime);top:-20rem;right:-12rem}.two{background:#5d72ff;bottom:-28rem;left:-12rem}
+    nav,footer{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between}nav{height:100px}.logo{color:var(--ink);text-decoration:none;font-size:1.65rem;font-weight:800;letter-spacing:-.08em}.lime{color:var(--lime)}
+    .status{color:var(--muted);font-family:monospace;font-size:.67rem;letter-spacing:.16em}.status i{display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 14px var(--lime);animation:pulse 2s infinite}
+    .hero{position:relative;z-index:1;width:min(100%,1080px);margin:7vh auto 4rem}.eyebrow,.label{color:var(--lime);font-family:monospace;font-size:.7rem;font-weight:600;letter-spacing:.2em}
+    h1{margin:-.04em 0 .18em;font-size:clamp(4.8rem,12vw,9.5rem);line-height:1;letter-spacing:-.085em;font-weight:700}.intro{margin:0 0 3rem;color:var(--muted);font-size:clamp(.95rem,2vw,1.15rem);line-height:1.6;letter-spacing:.04em}
+    .age-card,.countdown{border:1px solid rgba(255,255,255,.1);background:var(--panel);backdrop-filter:blur(20px);box-shadow:0 30px 80px rgba(0,0,0,.3)}.age-card{display:flex;align-items:center;justify-content:space-between;padding:clamp(1.5rem,4vw,3rem);border-radius:28px 28px 8px 8px}
+    .age-number{display:flex;align-items:flex-end;gap:1.2rem;margin-top:.4rem;font-size:clamp(5rem,13vw,9rem);font-weight:650;line-height:.9;letter-spacing:-.08em;font-variant-numeric:tabular-nums}.age-number small{margin-bottom:.8rem;color:var(--muted);font-family:monospace;font-size:.72rem;letter-spacing:.12em;white-space:nowrap}
+    .orbit{position:relative;display:grid;place-items:center;width:clamp(90px,14vw,140px);aspect-ratio:1;color:var(--lime);font-family:monospace;font-size:.75rem}.orbit-ring{position:absolute;inset:0;border:1px solid rgba(200,255,50,.35);border-radius:50%;animation:spin 10s linear infinite}.orbit-ring:after{content:"";position:absolute;width:9px;height:9px;left:10%;top:12%;border-radius:50%;background:var(--lime);box-shadow:0 0 18px var(--lime)}
+    .countdown{margin-top:10px;padding:clamp(1.5rem,4vw,3rem);border-radius:8px 8px 28px 28px}.countdown-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem}.countdown h2{margin:.45rem 0 0;font-size:clamp(1.5rem,4vw,2.5rem);letter-spacing:-.045em}.date{margin:0;color:var(--muted);font-family:monospace;font-size:.75rem}
+    .timer{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:start;gap:1.2vw;margin:2.5rem 0 2rem}.unit{display:flex;flex-direction:column;min-width:0}.value{font-family:monospace;font-size:clamp(2rem,7vw,5.6rem);line-height:1;letter-spacing:-.08em;font-variant-numeric:tabular-nums}.unit small{margin-top:.7rem;color:var(--muted);font-family:monospace;font-size:.62rem;letter-spacing:.16em}.sep{color:rgba(200,255,50,.55);font-family:monospace;font-size:clamp(1.8rem,5vw,4.5rem);line-height:1;animation:blink 1s steps(1) infinite}.track{height:3px;overflow:hidden;border-radius:10px;background:rgba(255,255,255,.08)}.fill{height:100%;background:var(--lime);box-shadow:0 0 12px rgba(200,255,50,.5);transition:width 1s linear}
+    footer{padding:2rem 0;color:#686c65;font-family:monospace;font-size:.62rem;letter-spacing:.15em}@keyframes pulse{50%{opacity:.4;transform:scale(.8)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{50%{opacity:.18}}
+    @media(max-width:640px){main{padding:0 1rem;background-size:32px 32px}nav{height:76px}.status{font-size:.53rem;letter-spacing:.09em}.hero{margin-top:5vh}h1{margin-bottom:.22em;font-size:clamp(4.2rem,26vw,6.6rem)}.intro{margin-bottom:2rem}.age-card,.countdown{padding:1.5rem}.orbit{width:82px}.age-number{font-size:5.2rem;gap:.7rem}.age-number small{font-size:.55rem;margin-bottom:.45rem}.countdown-heading{align-items:flex-start;flex-direction:column}.timer{gap:.4rem;margin:2rem 0 1.5rem}.value{font-size:clamp(1.75rem,10vw,2.8rem)}.sep{font-size:1.7rem}.unit small{font-size:.48rem;letter-spacing:.08em}}
+  </style>
+</head>
+<body><main><div class="ambient one"></div><div class="ambient two"></div>
+  <nav><a class="logo" href="#top">R<span class="lime">.</span></a><span class="status"><i></i>AVAILABLE FOR SOMETHING NEW</span></nav>
+  <section class="hero" id="top"><p class="eyebrow">HELLO, I'M</p><h1>Ryo<span class="lime">.</span></h1><p class="intro">日々、少しずつアップデート中。</p>
+    <div class="age-card"><div><span class="label">CURRENT AGE</span><div class="age-number"><span id="age">--</span><small>YEARS OLD</small></div></div><div class="orbit"><div class="orbit-ring"></div><span id="percent">--</span></div></div>
+    <section class="countdown"><div class="countdown-heading"><div><span class="label">NEXT UPDATE</span><h2 id="next-age">--</h2></div><p class="date" id="date">計算中…</p></div>
+      <div class="timer" aria-live="polite"><div class="unit"><span class="value" id="days">00</span><small>DAYS</small></div><span class="sep">:</span><div class="unit"><span class="value" id="hours">00</span><small>HOURS</small></div><span class="sep">:</span><div class="unit"><span class="value" id="minutes">00</span><small>MIN</small></div><span class="sep">:</span><div class="unit"><span class="value" id="seconds">00</span><small>SEC</small></div></div><div class="track"><div class="fill" id="progress"></div></div>
+    </section>
+  </section><footer><span>BASED IN JAPAN</span><span>© <span id="year"></span> RYO</span></footer>
+</main><script>
+  const birth={year:2006,month:2,day:18},pad=n=>String(n).padStart(2,'0');
+  function update(){const now=new Date(),thisBirthday=new Date(now.getFullYear(),birth.month,birth.day),passed=now>=thisBirthday,age=now.getFullYear()-birth.year-(passed?0:1),next=passed?new Date(now.getFullYear()+1,birth.month,birth.day):thisBirthday,last=new Date(next.getFullYear()-1,birth.month,birth.day),diff=Math.max(0,next-now),day=864e5,progress=(now-last)/(next-last)*100;
+    ageEl.textContent=age;nextAgeEl.textContent=age+1;dateEl.textContent=next.toLocaleDateString('ja-JP',{year:'numeric',month:'long',day:'numeric'});daysEl.textContent=pad(Math.floor(diff/day));hoursEl.textContent=pad(Math.floor(diff%day/36e5));minutesEl.textContent=pad(Math.floor(diff%36e5/6e4));secondsEl.textContent=pad(Math.floor(diff%6e4/1e3));percentEl.textContent=Math.min(100,progress).toFixed(1)+'%';progressEl.style.width=progress+'%'}
+  const ageEl=document.querySelector('#age'),nextAgeEl=document.querySelector('#next-age'),dateEl=document.querySelector('#date'),daysEl=document.querySelector('#days'),hoursEl=document.querySelector('#hours'),minutesEl=document.querySelector('#minutes'),secondsEl=document.querySelector('#seconds'),percentEl=document.querySelector('#percent'),progressEl=document.querySelector('#progress');document.querySelector('#year').textContent=new Date().getFullYear();update();setInterval(update,1000);
+</script></body></html>
